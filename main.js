@@ -39,4 +39,4 @@ function resetTimer() {
   timer = setInterval(() => next.click(), 6000);
 }
 
-resetTimer(); // Start autoplay
+resetTimer();
