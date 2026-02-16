@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inoriginal</title>
-    <link rel="icon" type="image/x-icon" href="./assets/svg/inoriginal-logo.svg">
+   <link rel="icon" type="image/x-icon" href="./assets/svg/inoriginal-logo.svg">
+    <link rel="stylesheet" href="./scss/style.css">
+
 </head>
 <body>
     <header>
@@ -12,7 +14,65 @@
             
         </nav>
     </header>
-    <footer>
-    </footer>
+    <main>
+      <section class="hero">
+  <div class="hero__slider">
+    <div class="hero__slide active">
+      <div class="hero__bg" style="background-image:url('assets/svg/new-year-ban.webp')"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h2 class="hero__title hero__title--script"></h2>
+        <h3 class="hero__subtitle"></h3>
+      </div>
+    </div>
+
+    <div class="hero__slide">
+      <div class="hero__bg" style="background-image:url('assets/svg/cartoon-hero.webp')"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <img src="assets/svg/cartoon hero.webp" alt="Gumball" class="hero__logo">
+        <p class="hero__description">Гамбол — котенок, постоянно попадающий в переделки. Он не учится на своих ошибках, снова и снова влипая в неприятности.</p>
+        <div class="hero__meta">
+          <span class="hero__badge">8.3</span>
+          <span class="hero__badge hero__badge--imdb">8.4</span>
+          <span class="hero__badge hero__badge--play">9.7</span>
+          <span class="hero__info">2011</span>
+          <span class="hero__info">Приключения</span>
+          <span class="hero__info">22 мин</span>
+          <span class="hero__info">12+</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__slide">
+      <div class="hero__bg" style="background-image:url('assets/svg/maninhero.webp')"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__title">THE <span class="hero__title--accent">PITT</span></h1>
+        <p class="hero__description">Драма от создателей "Скорой помощи" о буднях сотрудников отделения реанимации больницы в Питтсбурге. Ноа Уайли в главной роли.</p>
+        <div class="hero__meta">
+          <span class="hero__badge">7.9</span>
+          <span class="hero__info">2025</span>
+          <span class="hero__info">Драмы</span>
+          <span class="hero__info">50 мин</span>
+          <span class="hero__info">16+</span>
+        </div>
+      </div>
+    </div>
+
+    <button class="hero__arrow hero__arrow--left">&#10094;</button>
+    <button class="hero__arrow hero__arrow--right">&#10095;</button>
+
+    <div class="hero__dots">
+      <span class="hero__dot active"></span>
+      <span class="hero__dot"></span>
+      <span class="hero__dot"></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="main.js"></script>
+
 </body>
 </html>

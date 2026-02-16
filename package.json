@@ -7,7 +7,18 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+     "sass": "sass styles/style.scss styles/style.css --watch"
   },
-  "keywords": []
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blodriena/inoriginal_project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blodriena/inoriginal_project/issues"
+  },
+  "homepage": "https://github.com/blodriena/inoriginal_project#readme",
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
 }
