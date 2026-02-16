@@ -5,7 +5,7 @@
 @use 'mixin' as *;
 
 .hero {
-  height: 80vh; // Adjusted from 100vh to look more like a banner
+  height: 80vh; 
   position: relative;
   overflow: hidden;
   font-family: 'Inter', sans-serif;
@@ -21,7 +21,7 @@
     opacity: 0;
     transition: opacity 0.8s ease-in-out;
     display: flex;
-    align-items: center; // Centers content vertically
+    align-items: center; 
 
     &.active {
       opacity: 1;
@@ -33,14 +33,14 @@
     position: absolute;
     inset: 0;
     background-size: cover;
-    background-position: center right; // Keeps faces visible
+    background-position: center right; 
     z-index: 1;
   }
 
   &__overlay {
     position: absolute;
     inset: 0;
-    // This creates the cinematic dark fade from left to right
+
     background: linear-gradient(to right, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.4) 50%, transparent 100%);
     z-index: 2;
   }
@@ -78,7 +78,7 @@
   }
 
   &__badge {
-    background: #00cc66; // The green rating color
+    background: #00cc66; 
     padding: 4px 10px;
     border-radius: 6px;
     font-weight: bold;
@@ -112,7 +112,7 @@
   &__dots {
     position: absolute;
     bottom: 30px;
-    right: 50px; // Placed on the right like in your screenshots
+    right: 50px; 
     display: flex;
     gap: 8px;
     z-index: 4;
@@ -128,5 +128,75 @@
     transition: opacity 0.3s;
 
     &.active { opacity: 1; }
+  }
+}
+.hero {
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+
+  &__slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+
+    &.active {
+      opacity: 1;
+      z-index: 2;
+    }
+  }
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center right; 
+    z-index: 1;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+    z-index: 2;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 3;
+    padding: 0 60px;
+    max-width: 550px; 
+    color: white;
+    text-align: left;
+  }
+
+  &__description {
+    margin: 20px 0;
+    font-size: 16px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  &__badge {
+    background: #00cc66; 
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+
+    img { width: 16px; } 
   }
 }
